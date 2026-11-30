@@ -1,0 +1,1478 @@
+[
+ {
+  "name": "Українське радіо",
+  "streamUrl": "https://radio3.ukr.radio/ur1-mp3-m",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 1,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio3.ukr.radio/ur1-mp3-m": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо НВ",
+  "streamUrl": "https://online-radio.nv.ua/radionv.mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 2,
+  "active": true,
+  "mirrors": [
+   "http://91.218.212.84:8000/radionv.mp3"
+  ],
+  "urlBitrates": {
+   "https://online-radio.nv.ua/radionv.mp3": 128,
+   "http://91.218.212.84:8000/radionv.mp3": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Громадське радіо",
+  "streamUrl": "http://91.218.212.67:8000/stream",
+  "website": "",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 3,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://91.218.212.67:8000/stream": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Єдині новини",
+  "streamUrl": "https://online-news.radioplayer.ua/RadioNews",
+  "website": "",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 4,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://online-news.radioplayer.ua/RadioNews": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Informator FM",
+  "streamUrl": "https://main.inf.fm:8101/;?type=http&nocache=221893",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 5,
+  "active": true,
+  "mirrors": [
+   "https://main.inf.fm:8101/;"
+  ],
+  "urlBitrates": {
+   "https://main.inf.fm:8101/;?type=http&nocache=221893": 128,
+   "https://main.inf.fm:8101/;": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Радіо Накипіло",
+  "streamUrl": "https://radiostream.nakypilo.ua/full",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 6,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radiostream.nakypilo.ua/full": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Ми з України",
+  "streamUrl": "https://stream4.nadaje.com:9889/lux",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 7,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream4.nadaje.com:9889/lux": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Army FM",
+  "streamUrl": "https://icecast.armyfm.com.ua:8443/ArmyFM",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 8,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://icecast.armyfm.com.ua:8443/ArmyFM": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Urban Space Radio",
+  "streamUrl": "http://stream.urbanspaceradio.com:8000/urban-space-radio-mjoy",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Новини та розмови",
+  "order": 9,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://stream.urbanspaceradio.com:8000/urban-space-radio-mjoy": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kiss FM",
+  "streamUrl": "https://online.kissfm.ua/KissFM_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 10,
+  "active": true,
+  "mirrors": [
+   "http://online.kissfm.ua/KissFM",
+   "https://online.kissfm.ua/KissFM"
+  ],
+  "urlBitrates": {
+   "https://online.kissfm.ua/KissFM_HD": 320,
+   "http://online.kissfm.ua/KissFM": 128,
+   "https://online.kissfm.ua/KissFM": 128
+  },
+  "mirrorBitrates": [
+   128,
+   128
+  ]
+ },
+ {
+  "name": "Kiss FM Digital",
+  "streamUrl": "https://online.kissfm.ua/KissFM_Digital_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 11,
+  "active": true,
+  "mirrors": [
+   "https://online.kissfm.ua/KissFM_Digital"
+  ],
+  "urlBitrates": {
+   "https://online.kissfm.ua/KissFM_Digital_HD": 320,
+   "https://online.kissfm.ua/KissFM_Digital": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Хіт FM",
+  "streamUrl": "https://online.hitfm.ua/HitFM_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 12,
+  "active": true,
+  "mirrors": [
+   "https://online.hitfm.ua/HitFM"
+  ],
+  "urlBitrates": {
+   "https://online.hitfm.ua/HitFM_HD": 320,
+   "https://online.hitfm.ua/HitFM": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Хіт FM Топ",
+  "streamUrl": "https://online.hitfm.ua/HitFM_Top",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 13,
+  "active": true,
+  "mirrors": [
+   "http://online.hitfm.ua/HitFM_Top"
+  ],
+  "urlBitrates": {
+   "https://online.hitfm.ua/HitFM_Top": 128,
+   "http://online.hitfm.ua/HitFM_Top": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Хіт FM Найбільші хіти",
+  "streamUrl": "https://online.hitfm.ua/HitFM_Best_Live",
+  "website": "",
+  "logo": "",
+  "bitrate": 32,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 14,
+  "active": true,
+  "mirrors": [
+   "http://online.hitfm.ua/HitFM_Best"
+  ],
+  "urlBitrates": {
+   "https://online.hitfm.ua/HitFM_Best_Live": 32,
+   "http://online.hitfm.ua/HitFM_Best": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Люкс FM",
+  "streamUrl": "http://lux.radio.tvstitch.com/kyiv/lux_adv_sd",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 15,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://lux.radio.tvstitch.com/kyiv/lux_adv_sd": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо Максимум",
+  "streamUrl": "http://lux.radio.tvstitch.com/kyiv/max_adv_sd",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 16,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://lux.radio.tvstitch.com/kyiv/max_adv_sd": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Наше Радіо",
+  "streamUrl": "http://online.nasheradio.ua/NasheRadio",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 17,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://online.nasheradio.ua/NasheRadio": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Мелодія FM",
+  "streamUrl": "https://online.melodiafm.ua/MelodiaFM",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 18,
+  "active": true,
+  "mirrors": [
+   "http://online.melodiafm.ua/MelodiaFM"
+  ],
+  "urlBitrates": {
+   "https://online.melodiafm.ua/MelodiaFM": 128,
+   "http://online.melodiafm.ua/MelodiaFM": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Мелодія FM International",
+  "streamUrl": "https://online.melodiafm.ua/MelodiaFM_Int",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 19,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://online.melodiafm.ua/MelodiaFM_Int": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо П'ятниця",
+  "streamUrl": "https://cast.mediaonline.net.ua/radiopyatnica320",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 20,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cast.mediaonline.net.ua/radiopyatnica320": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Країна FM",
+  "streamUrl": "http://live.radioec.com.ua:8000/kiev",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 21,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://live.radioec.com.ua:8000/kiev": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Авторадіо",
+  "streamUrl": "https://cast.mediaonline.net.ua/avtoradio",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 22,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cast.mediaonline.net.ua/avtoradio": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "DJFM",
+  "streamUrl": "https://cast.fex.net/djfm_x",
+  "website": "",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 23,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cast.fex.net/djfm_x": 256
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо Трек",
+  "streamUrl": "http://online2.radiotrek.rv.ua:8000/AAC+_64",
+  "website": "",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 24,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://online2.radiotrek.rv.ua:8000/AAC+_64": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Gold",
+  "streamUrl": "https://online.radioplayer.ua/RadioGold",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 25,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://online.radioplayer.ua/RadioGold": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "SUN FM Ukraine",
+  "streamUrl": "https://ec5.yesstreaming.net:2225/stream",
+  "website": "",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 26,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://ec5.yesstreaming.net:2225/stream": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "SUN FM Плюс",
+  "streamUrl": "https://ec5.yesstreaming.net:3525/stream",
+  "website": "",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 27,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://ec5.yesstreaming.net:3525/stream": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "MJoy Radio Great",
+  "streamUrl": "https://stream.mjoy.ua:8443/radio-great",
+  "website": "",
+  "logo": "",
+  "bitrate": 160,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 28,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.mjoy.ua:8443/radio-great": 160
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "MJoy Radio Ego",
+  "streamUrl": "https://stream.mjoy.ua:8443/radio-egoisty",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 29,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.mjoy.ua:8443/radio-egoisty": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "UKIE Radio",
+  "streamUrl": "https://cast.ukieradio.com/proxy/ukieradio/stream",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Поп і хіти",
+  "order": 30,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cast.ukieradio.com/proxy/ukieradio/stream": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kiss FM Ukrainian",
+  "streamUrl": "https://online.kissfm.ua/KissFM_Ukr",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Українські хіти",
+  "order": 31,
+  "active": true,
+  "mirrors": [
+   "https://online.kissfm.ua/KissFM_Ukr_HD"
+  ],
+  "urlBitrates": {
+   "https://online.kissfm.ua/KissFM_Ukr": 128,
+   "https://online.kissfm.ua/KissFM_Ukr_HD": 320
+  },
+  "mirrorBitrates": [
+   320
+  ]
+ },
+ {
+  "name": "Хіт FM Українські хіти",
+  "streamUrl": "https://online.hitfm.ua/HitFM_Ukr",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Українські хіти",
+  "order": 32,
+  "active": true,
+  "mirrors": [
+   "http://online.hitfm.ua/HitFM_Ukr"
+  ],
+  "urlBitrates": {
+   "https://online.hitfm.ua/HitFM_Ukr": 128,
+   "http://online.hitfm.ua/HitFM_Ukr": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Радіо Шлягер FM",
+  "streamUrl": "https://cast.brg.ua/shanson_main_public_mp3_hq",
+  "website": "",
+  "logo": "",
+  "bitrate": 224,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Українські хіти",
+  "order": 33,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cast.brg.ua/shanson_main_public_mp3_hq": 224
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Гуляй Радіо",
+  "streamUrl": "https://online.radioplayer.ua/GuliayRadio",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Українські хіти",
+  "order": 34,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://online.radioplayer.ua/GuliayRadio": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "RZK — Радіо з криївки",
+  "streamUrl": "https://stream.mjoy.ua:8443/radio-z-kryjivky",
+  "website": "",
+  "logo": "",
+  "bitrate": 160,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Українські хіти",
+  "order": 35,
+  "active": true,
+  "mirrors": [
+   "http://stream.mjoy.ua:8000/rzk-aac"
+  ],
+  "urlBitrates": {
+   "https://stream.mjoy.ua:8443/radio-z-kryjivky": 160,
+   "http://stream.mjoy.ua:8000/rzk-aac": 64
+  },
+  "mirrorBitrates": [
+   64
+  ]
+ },
+ {
+  "name": "Радіо Прищепкін",
+  "streamUrl": "https://radio.ukraudio.com/channel4.aac",
+  "website": "",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Українські хіти",
+  "order": 36,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.ukraudio.com/channel4.aac": 256
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо Карамелька",
+  "streamUrl": "https://radio.ukraudio.com/channel5.aac",
+  "website": "",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Українські хіти",
+  "order": 37,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.ukraudio.com/channel5.aac": 256
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio ROKS",
+  "streamUrl": "https://online.radioroks.ua/RadioROKS_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Рок",
+  "order": 38,
+  "active": true,
+  "mirrors": [
+   "http://online.radioroks.ua/RadioROKS",
+   "http://195.95.206.13:8000/RadioROKS"
+  ],
+  "urlBitrates": {
+   "https://online.radioroks.ua/RadioROKS_HD": 320,
+   "http://online.radioroks.ua/RadioROKS": 128,
+   "http://195.95.206.13:8000/RadioROKS": 128
+  },
+  "mirrorBitrates": [
+   128,
+   128
+  ]
+ },
+ {
+  "name": "Radio ROKS Ukrainian Rock",
+  "streamUrl": "http://online.radioroks.ua/RadioROKS_Ukr_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Рок",
+  "order": 39,
+  "active": true,
+  "mirrors": [
+   "https://online.radioroks.ua/RadioROKS_Ukr"
+  ],
+  "urlBitrates": {
+   "http://online.radioroks.ua/RadioROKS_Ukr_HD": 320,
+   "https://online.radioroks.ua/RadioROKS_Ukr": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Radio ROKS Classic Rock",
+  "streamUrl": "https://online.radioroks.ua/RadioROKS_ClassicRock_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Рок",
+  "order": 40,
+  "active": true,
+  "mirrors": [
+   "https://online.radioroks.ua/RadioROKS_ClassicRock"
+  ],
+  "urlBitrates": {
+   "https://online.radioroks.ua/RadioROKS_ClassicRock_HD": 320,
+   "https://online.radioroks.ua/RadioROKS_ClassicRock": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Radio ROKS New Rock",
+  "streamUrl": "http://online.radioroks.ua/RadioROKS_NewRock_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Рок",
+  "order": 41,
+  "active": true,
+  "mirrors": [
+   "https://online.radioroks.ua/RadioROKS_NewRock"
+  ],
+  "urlBitrates": {
+   "http://online.radioroks.ua/RadioROKS_NewRock_HD": 320,
+   "https://online.radioroks.ua/RadioROKS_NewRock": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Radio ROKS Hard'n'Heavy",
+  "streamUrl": "http://online.radioroks.ua/RadioROKS_HardnHeavy_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Рок",
+  "order": 42,
+  "active": true,
+  "mirrors": [
+   "https://online.radioroks.ua/RadioROKS_HardnHeavy"
+  ],
+  "urlBitrates": {
+   "http://online.radioroks.ua/RadioROKS_HardnHeavy_HD": 320,
+   "https://online.radioroks.ua/RadioROKS_HardnHeavy": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Radio ROKS Ballads",
+  "streamUrl": "http://online.radioroks.ua/RadioROKS_Ballads",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Рок",
+  "order": 43,
+  "active": true,
+  "mirrors": [
+   "https://online.radioroks.ua/RadioROKS_Ballads"
+  ],
+  "urlBitrates": {
+   "http://online.radioroks.ua/RadioROKS_Ballads": 128,
+   "https://online.radioroks.ua/RadioROKS_Ballads": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "SUN FM Rock",
+  "streamUrl": "https://ec5.yesstreaming.net:3655/stream",
+  "website": "",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Рок",
+  "order": 44,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://ec5.yesstreaming.net:3655/stream": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kiss FM Deep",
+  "streamUrl": "https://online.kissfm.ua/KissFM_Deep",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Танцювальна",
+  "order": 45,
+  "active": true,
+  "mirrors": [
+   "http://online.kissfm.ua/KissFM_Deep_Live"
+  ],
+  "urlBitrates": {
+   "https://online.kissfm.ua/KissFM_Deep": 128,
+   "http://online.kissfm.ua/KissFM_Deep_Live": 32
+  },
+  "mirrorBitrates": [
+   32
+  ]
+ },
+ {
+  "name": "Мелодія FM Disco",
+  "streamUrl": "https://online.melodiafm.ua/MelodiaFM_Disco",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Танцювальна",
+  "order": 46,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://online.melodiafm.ua/MelodiaFM_Disco": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Trance Is Star Radio",
+  "streamUrl": "https://listen2.myradio24.com/tisradio",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Танцювальна",
+  "order": 47,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen2.myradio24.com/tisradio": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Brokenbeats",
+  "streamUrl": "https://stream.brokenbeats.net/tune",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Танцювальна",
+  "order": 48,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.brokenbeats.net/tune": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "KEXXX.Rocks",
+  "streamUrl": "https://listen1.myradio24.com/51020",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Танцювальна",
+  "order": 49,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen1.myradio24.com/51020": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо Relax",
+  "streamUrl": "https://online.radiorelax.ua/RadioRelax",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Релакс і джаз",
+  "order": 50,
+  "active": true,
+  "mirrors": [
+   "http://online.radiorelax.ua/RadioRelax"
+  ],
+  "urlBitrates": {
+   "https://online.radiorelax.ua/RadioRelax": 128,
+   "http://online.radiorelax.ua/RadioRelax": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Radio Relax Instrumental",
+  "streamUrl": "https://online.radiorelax.ua/RadioRelax_Instrumental_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Релакс і джаз",
+  "order": 51,
+  "active": true,
+  "mirrors": [
+   "https://online.radiorelax.ua/RadioRelax_Instrumental"
+  ],
+  "urlBitrates": {
+   "https://online.radiorelax.ua/RadioRelax_Instrumental_HD": 320,
+   "https://online.radiorelax.ua/RadioRelax_Instrumental": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Мелодія FM Romantic",
+  "streamUrl": "http://online.melodiafm.ua/MelodiaFM_Romantic_Live",
+  "website": "",
+  "logo": "",
+  "bitrate": 32,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Релакс і джаз",
+  "order": 52,
+  "active": true,
+  "mirrors": [
+   "https://online.melodiafm.ua/MelodiaFM_Romantic"
+  ],
+  "urlBitrates": {
+   "http://online.melodiafm.ua/MelodiaFM_Romantic_Live": 32,
+   "https://online.melodiafm.ua/MelodiaFM_Romantic": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Радіо Nostalgie",
+  "streamUrl": "http://lux.radio.tvstitch.com/kyiv/nst_adv_sd",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Релакс і джаз",
+  "order": 53,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://lux.radio.tvstitch.com/kyiv/nst_adv_sd": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Jazz",
+  "streamUrl": "http://online.radiojazz.ua/RadioJazz",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Релакс і джаз",
+  "order": 54,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://online.radiojazz.ua/RadioJazz": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Jazz Cover",
+  "streamUrl": "https://online.radiojazz.ua/RadioJazz_Cover_HD",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Релакс і джаз",
+  "order": 55,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://online.radiojazz.ua/RadioJazz_Cover_HD": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Львівська хвиля",
+  "streamUrl": "http://onair.lviv.fm:8000/lviv.fm",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 56,
+  "active": true,
+  "mirrors": [
+   "http://onair.lviv.fm:8000/lviv32.fm"
+  ],
+  "urlBitrates": {
+   "http://onair.lviv.fm:8000/lviv.fm": 128,
+   "http://onair.lviv.fm:8000/lviv32.fm": 96
+  },
+  "mirrorBitrates": [
+   96
+  ]
+ },
+ {
+  "name": "Люкс FM Львів",
+  "streamUrl": "http://icecast.luxnet.ua/luxlviv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 57,
+  "active": true,
+  "mirrors": [
+   "https://streamvideo.luxnet.ua/luxlviv/luxlviv.stream/playlist.m3u8"
+  ],
+  "urlBitrates": {
+   "http://icecast.luxnet.ua/luxlviv": 128,
+   "https://streamvideo.luxnet.ua/luxlviv/luxlviv.stream/playlist.m3u8": 192
+  },
+  "mirrorBitrates": [
+   192
+  ]
+ },
+ {
+  "name": "Твоє Радіо",
+  "streamUrl": "https://complex.in.ua/tvoeRadio",
+  "website": "",
+  "logo": "",
+  "bitrate": 80,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 58,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://complex.in.ua/tvoeRadio": 80
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Стрий ФМ",
+  "streamUrl": "http://193.53.83.13:8000/stryi-fm_mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 59,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://193.53.83.13:8000/stryi-fm_mp3": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Фреш Радіо",
+  "streamUrl": "http://193.53.83.3:8000/fresh-fm_mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 60,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://193.53.83.3:8000/fresh-fm_mp3": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Бар FM",
+  "streamUrl": "http://176.105.207.222:8000/barfm_live320",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 61,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://176.105.207.222:8000/barfm_live320": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо Вежа",
+  "streamUrl": "https://listen6.myradio24.com/69829",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 62,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen6.myradio24.com/69829": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Буковинська хвиля",
+  "streamUrl": "https://100.cv.ua:8443/play",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 63,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://100.cv.ua:8443/play": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Надвірна FM",
+  "streamUrl": "http://195.114.96.114:7878/",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 64,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://195.114.96.114:7878/": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Подільське радіо",
+  "streamUrl": "https://podilske.com:8013/p-radio",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 65,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://podilske.com:8013/p-radio": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо 10",
+  "streamUrl": "https://stream.chv.ua:8443/acc.mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 66,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.chv.ua:8443/acc.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо Сяйво",
+  "streamUrl": "https://stream.ntktv.ua/syaivo.mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 67,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.ntktv.ua/syaivo.mp3": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо Дзвони",
+  "streamUrl": "https://radio.dzvony.org.ua/",
+  "website": "",
+  "logo": "",
+  "bitrate": 48,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 68,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.dzvony.org.ua/": 48
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Закарпаття FM",
+  "streamUrl": "http://195.234.148.51:8000/;",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 69,
+  "active": true,
+  "mirrors": [
+   "http://195.234.148.51:8000/;stream.mp3"
+  ],
+  "urlBitrates": {
+   "http://195.234.148.51:8000/;": 128,
+   "http://195.234.148.51:8000/;stream.mp3": 128
+  },
+  "mirrorBitrates": [
+   128
+  ]
+ },
+ {
+  "name": "Rusyn FM",
+  "streamUrl": "https://stream.rusyn.fm/rusyny.mp3",
+  "website": "",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 70,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.rusyn.fm/rusyny.mp3": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Uh Radio",
+  "streamUrl": "http://193.169.80.7:8001/efir",
+  "website": "",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 71,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://193.169.80.7:8001/efir": 256
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Радіо NovaLine",
+  "streamUrl": "http://stream.novaline.net.ua:80/Novaline_192",
+  "website": "",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Регіональні",
+  "order": 72,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://stream.novaline.net.ua:80/Novaline_192": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Голос Надії",
+  "streamUrl": "https://s4.radio.co/s052c88338/listen",
+  "website": "",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Духовні",
+  "order": 73,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://s4.radio.co/s052c88338/listen": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Maria Ukraine",
+  "streamUrl": "http://dreamsiteradiocp.com:8022/stream",
+  "website": "",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Духовні",
+  "order": 74,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://dreamsiteradiocp.com:8022/stream": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Holos FM",
+  "streamUrl": "http://holos.fm:8000/holos",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ukrainian",
+  "country": "Ukraine",
+  "category": "Духовні",
+  "order": 75,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://holos.fm:8000/holos": 128
+  },
+  "mirrorBitrates": []
+ }
+]
